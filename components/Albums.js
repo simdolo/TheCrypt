@@ -3,22 +3,22 @@ const albums = [
     title: "Nec Plus Ultra",
     date: "2012",
     cover: "/images/albums/NecPlusUltra.jpg",
-    spotify: "#",
-    youtube: "#",
+    spotify: "https://open.spotify.com/album/6c7raO7rprUJhQpzerPBxg?si=q5MNVIgtSvCDrUmmgExIrA",
+    youtube: "https://www.youtube.com/watch?v=XYKphMT5aHQ&list=PLefza5SaewrjmGBxbsrGDiSKiZrPd3UAz",
   },
   {
     title: "Weapons Recollected",
     date: "2005",
     cover: "/images/albums/WeaponsRecollected.jpg",
-    spotify: "#",
-    youtube: "#",
+    spotify: "https://open.spotify.com/album/4Do3CDOeX4U1zrMxbGvXxz?si=UiSZBqKkTDGkMj7TE5alAw",
+    youtube: "https://www.youtube.com/watch?v=HchPQ9evgfQ&list=PLefza5SaewrjmGBxbsrGDiSKiZrPd3UAz&index=3",
   },
   {
     title: "Bestialmente",
     date: "2007",
     cover: "/images/albums/Bestialmente.jpg",
-    spotify: "#",
-    youtube: "#",
+    spotify: "https://open.spotify.com/album/0lMnKXtNHfRrGf5YC6YL5C?si=oyXW_EtxTYeoyNm9vEfGWA   ",
+    youtube: "https://www.youtube.com/watch?v=RtojON7IS6Y&list=PLefza5SaewrjmGBxbsrGDiSKiZrPd3UAz&index=2",
   },
 ];
 

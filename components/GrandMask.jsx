@@ -75,7 +75,7 @@ export default function GrandMask() {
               maskRef.current,
               {
                 scale: MASK_END_SCALE,
-                duration: 1,
+                duration: 0.5,
                 ease: "none",
               },
               0,

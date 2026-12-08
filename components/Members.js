@@ -157,7 +157,7 @@ export default function Members() {
                 transition-all duration-500
                 ${
                   active === index
-                    ? "translate-y-[-8px] opacity-0"
+                    ? "-translate-y-2 opacity-0"
                     : "translate-y-0 opacity-100 text-stone-600"
                 }
             `}

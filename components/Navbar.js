@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Link from "next/link";
 
 export default function Navbar() {
   const [visible, setVisible] = useState(false);
@@ -9,7 +10,11 @@ export default function Navbar() {
   useEffect(() => {
     const hero = document.getElementById("grand-mask");
 
-    if (!hero) return;
+    // If there is no homepage hero, always show navbar
+    if (!hero) {
+      setVisible(true);
+      return;
+    }
 
     const observer = new IntersectionObserver(
       ([entry]) => {
@@ -17,7 +22,7 @@ export default function Navbar() {
       },
       {
         threshold: 0.05,
-      }
+      },
     );
 
     observer.observe(hero);
@@ -26,9 +31,9 @@ export default function Navbar() {
   }, []);
 
   const links = [
-    { name: "MERCH", href: "#merch" },
-    { name: "LIVE", href: "#live" },
-    { name: "CONTACT", href: "#contact" },
+    { name: "MERCH", href: "/#merch" },
+    { name: "LIVE", href: "/liveconcerts" },
+    { name: "CONTACT", href: "/#contact" },
   ];
 
   return (
@@ -46,11 +51,7 @@ export default function Navbar() {
         transition-all
         duration-700
         ease-out
-        ${
-          visible
-            ? "translate-y-0 opacity-100"
-            : "-translate-y-full opacity-0"
-        }
+        ${visible ? "translate-y-0 opacity-100" : "-translate-y-full opacity-0"}
       `}
     >
       <nav className="mx-auto max-w-[1600px] pointer-events-auto">
@@ -82,12 +83,8 @@ export default function Navbar() {
 
           {/* Main navbar */}
           <div className="flex h-20 items-center justify-between px-6 lg:px-10">
-
             {/* LOGO */}
-            <a
-              href="#"
-              className="group flex h-full items-center"
-            >
+            <a href="#" className="group flex h-full items-center">
               <img
                 src="/images/Icon_C_flat.png"
                 alt="The Crypt"
@@ -108,7 +105,7 @@ export default function Navbar() {
             {/* Desktop navigation */}
             <div className="hidden items-center gap-2 md:flex">
               {links.map((link, index) => (
-                <a
+                <Link
                   key={link.name}
                   href={link.href}
                   className="
@@ -160,7 +157,7 @@ export default function Navbar() {
                       group-hover:scale-x-100
                     "
                   />
-                </a>
+                </Link>
               ))}
             </div>
 
@@ -187,11 +184,7 @@ export default function Navbar() {
                   bg-stone-300
                   transition-transform
                   duration-300
-                  ${
-                    open
-                      ? "rotate-45"
-                      : "-translate-y-2"
-                  }
+                  ${open ? "rotate-45" : "-translate-y-2"}
                 `}
               />
 
@@ -204,11 +197,7 @@ export default function Navbar() {
                   bg-stone-300
                   transition-opacity
                   duration-300
-                  ${
-                    open
-                      ? "opacity-0"
-                      : "opacity-100"
-                  }
+                  ${open ? "opacity-0" : "opacity-100"}
                 `}
               />
 
@@ -221,11 +210,7 @@ export default function Navbar() {
                   bg-stone-300
                   transition-transform
                   duration-300
-                  ${
-                    open
-                      ? "-rotate-45"
-                      : "translate-y-2"
-                  }
+                  ${open ? "-rotate-45" : "translate-y-2"}
                 `}
               />
             </button>
@@ -240,16 +225,12 @@ export default function Navbar() {
               transition-all
               duration-500
               md:hidden
-              ${
-                open
-                  ? "max-h-96 opacity-100"
-                  : "max-h-0 opacity-0"
-              }
+              ${open ? "max-h-96 opacity-100" : "max-h-0 opacity-0"}
             `}
           >
             <div className="flex flex-col px-6 py-5">
               {links.map((link, index) => (
-                <a
+                <Link
                   key={link.name}
                   href={link.href}
                   onClick={() => setOpen(false)}
@@ -287,7 +268,7 @@ export default function Navbar() {
                   >
                     →
                   </span>
-                </a>
+                </Link>
               ))}
             </div>
           </div>
