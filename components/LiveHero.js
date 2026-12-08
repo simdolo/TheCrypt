@@ -4,7 +4,7 @@ export default function LiveHero() {
 
       {/* Background image */}
       <img
-        src="/images/hero.jpg"
+        src="/images/Livehero.jpg"
         alt="THE CRYPT live"
         className="absolute inset-0 h-full w-full object-cover object-center grayscale"
       />

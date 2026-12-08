@@ -31,9 +31,9 @@ export default function Navbar() {
   }, []);
 
   const links = [
-    { name: "MERCH", href: "/#merch" },
+    { name: "MERCH", href: "/merch" },
     { name: "LIVE", href: "/liveconcerts" },
-    { name: "CONTACT", href: "/#contact" },
+    { name: "CONTACT", href: "/contact" },
   ];
 
   return (
@@ -84,7 +84,7 @@ export default function Navbar() {
           {/* Main navbar */}
           <div className="flex h-20 items-center justify-between px-6 lg:px-10">
             {/* LOGO */}
-            <a href="#" className="group flex h-full items-center">
+            <a href="/" className="group flex h-full items-center">
               <img
                 src="/images/Icon_C_flat.png"
                 alt="The Crypt"
