@@ -1,6 +1,7 @@
 import { Geist, Geist_Mono, Playfair_Display_SC } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -50,6 +51,7 @@ export default function RootLayout({ children }) {
         <div className="relative z-10 flex min-h-full flex-col">
           <Navbar />
           {children}
+          <Footer />
         </div>
       </body>
     </html>
